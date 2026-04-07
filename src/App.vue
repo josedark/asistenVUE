@@ -1,7 +1,7 @@
 <template>
   <div class="app-shell">
     <header class="topbar">
-      <div class="brand">Gestion de Asistencia SNE 911</div>
+      <div class="brand">Gestion de asistencia SNE 911</div>
       <nav v-if="store.user" class="nav-links">
         <router-link to="/dashboard">Dashboard</router-link>
         <router-link to="/attendance">Lista de Asistencia</router-link>
@@ -14,7 +14,7 @@
     </main>
 
     <footer class="footer">
-      <p>App de asistencia creada con Vue 3 y Vite</p>
+      <p>2026 URDO---Temporal </p>
     </footer>
   </div>
 </template>
